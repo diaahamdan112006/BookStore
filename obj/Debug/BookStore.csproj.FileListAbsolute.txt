@@ -1,0 +1,7 @@
+C:\Users\waelp\Desktop\ClaudeCode\New folder (2)\Bookstore\obj\Debug\BookStore.csproj.AssemblyReference.cache
+C:\Users\waelp\Desktop\ClaudeCode\New folder (2)\Bookstore\obj\Debug\BookStore.csproj.CoreCompileInputs.cache
+C:\Users\waelp\Desktop\ClaudeCode\New folder (2)\Bookstore\bin\BookStore.dll.config
+C:\Users\waelp\Desktop\ClaudeCode\New folder (2)\Bookstore\bin\BookStore.dll
+C:\Users\waelp\Desktop\ClaudeCode\New folder (2)\Bookstore\bin\BookStore.pdb
+C:\Users\waelp\Desktop\ClaudeCode\New folder (2)\Bookstore\obj\Debug\BookStore.dll
+C:\Users\waelp\Desktop\ClaudeCode\New folder (2)\Bookstore\obj\Debug\BookStore.pdb
